@@ -1,9 +1,5 @@
-D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.csproj.AssemblyReference.cache
-D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.GeneratedMSBuildEditorConfig.editorconfig
-D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.AssemblyInfoInputs.cache
-D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.AssemblyInfo.cs
-D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.csproj.CoreCompileInputs.cache
 D:\Desktop\Project_2\bin\Debug\net8.0\project.sqlite
+D:\Desktop\Project_2\bin\Debug\net8.0\Properties\appsettings.json
 D:\Desktop\Project_2\bin\Debug\net8.0\Project_2.exe
 D:\Desktop\Project_2\bin\Debug\net8.0\Project_2.deps.json
 D:\Desktop\Project_2\bin\Debug\net8.0\Project_2.runtimeconfig.json
@@ -15,6 +11,8 @@ D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
@@ -44,10 +42,15 @@ D:\Desktop\Project_2\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
 D:\Desktop\Project_2\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.csproj.AssemblyReference.cache
+D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.AssemblyInfoInputs.cache
+D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.AssemblyInfo.cs
+D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.csproj.CoreCompileInputs.cache
+D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.sourcelink.json
 D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.csproj.Up2Date
 D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.dll
 D:\Desktop\Project_2\obj\Debug\net8.0\refint\Project_2.dll
 D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.pdb
 D:\Desktop\Project_2\obj\Debug\net8.0\Project_2.genruntimeconfig.cache
 D:\Desktop\Project_2\obj\Debug\net8.0\ref\Project_2.dll
-D:\Desktop\Project_2\bin\Debug\net8.0\Properties\appsettings.json

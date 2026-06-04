@@ -1,3 +1,5 @@
+using System;
+using System.Threading.Tasks;
 using Telegram.Bot;
 using Telegram.Bot.Polling;
 using TelegramBot.Controllers;
@@ -9,9 +11,10 @@ namespace TelegramBot.Services
         private readonly ITelegramBotClient _botClient;
         private readonly UpdateController _updateController;
 
-        public BotService(string token, UpdateController updateController)
+        // Тепер конструктор приймає інтерфейс, який DI-контейнер вже знає
+        public BotService(ITelegramBotClient botClient, UpdateController updateController)
         {
-            _botClient = new TelegramBotClient(token);
+            _botClient = botClient;
             _updateController = updateController;
         }
 
@@ -19,17 +22,16 @@ namespace TelegramBot.Services
         {
             var receiverOptions = new ReceiverOptions
             {
-                AllowedUpdates = { } // Отримувати всі типи оновлень
+                AllowedUpdates = { } 
             };
 
             _botClient.StartReceiving(
                 (client, update, token) => _updateController.HandleUpdateAsync(update),
-                (client, exception, token) => Task.CompletedTask, // Тут має бути логування помилок
+                (client, exception, token) => Task.CompletedTask,
                 receiverOptions
             );
 
             Console.WriteLine("Бот запущений...");
-            Console.ReadLine();
         }
     }
 }

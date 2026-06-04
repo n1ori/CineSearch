@@ -1,11 +1,12 @@
-namespace TelegramBot.Entities
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace Project_2
 {
     public class Movie
     {
-        public int Id { get; set; } 
+        [Column("poster_index")]
+        public int PosterIndex { get; set; } // Використовуємо це поле для ID
         
-        // Знак '?' дозволяє полям бути null, що прибере попередження (warnings)
-        public string? PosterIndex { get; set; }
         public string? MovieName { get; set; }
         public string? ReleasedYear { get; set; }
         public string? Certificate { get; set; }
@@ -21,5 +22,6 @@ namespace TelegramBot.Entities
         public string? Star4 { get; set; }
         public long NoOfVotes { get; set; }
         public string? Gross { get; set; }
+        
     }
 }
